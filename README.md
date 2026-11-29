@@ -30,6 +30,16 @@
 
 <table>
   <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/PavelDemyanenko/mcp-skillguard"><strong>🆕 MCP SkillGuard</strong></a><br/>
+      Skills over MCP with human-in-the-loop guardrails — Spring Boot Starter:<br/>
+      stateless MRTR Elicitation (MCP 2026-07-28), tenant isolation, policy checks.<br/>
+      <a href="https://github.com/PavelDemyanenko/mcp-skillguard/releases/tag/v0.1.0"><img alt="Release v0.1.0" src="https://img.shields.io/badge/release-v0.1.0-blue?style=flat-square"></a>
+      <img alt="Java 21+" src="https://img.shields.io/badge/Java-21%2B-blue?style=flat-square">
+      <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square">
+    </td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/PavelDemyanenko/figma-mcp-compact">
         <img src="https://github-readme-stats.vercel.app/api/pin/?username=PavelDemyanenko&repo=figma-mcp-compact&hide_border=true&theme=transparent" alt="Figma MCP Compact — Figma designs for AI agents with ~94% fewer tokens"/>
