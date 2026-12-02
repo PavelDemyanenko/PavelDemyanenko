@@ -1,0 +1,63 @@
+name: Refresh profile cards
+
+# Cards are committed as static SVG, so the README never depends on a third-party
+# image host (the public github-readme-stats instance is dead: 503 DEPLOYMENT_PAUSED).
+# The upstream renderer demands an API token even for public data, so it runs here
+# against the job's own ephemeral GITHUB_TOKEN. Deliberately narrow:
+#   - no personal token is stored in this repo's secrets
+#   - upstream renderer pinned to a full commit SHA, not a moving branch
+#   - permissions limited to contents:write on this repo
+#   - schedule/dispatch only, so a fork PR can never run this job
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_USER: PavelDemyanenko
+      REPOS: mcp-skillguard backlog-mcp-prioritizer figma-mcp-compact gulp-parker chart-pilot
+      GRS_REPO: anuraghazra/github-readme-stats
+      GRS_SHA: 54a7985aeefda00d5eadb55b80c17c7f976c37d2
+      GRS_PORT: 9123
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Checkout pinned renderer
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.GRS_REPO }}
+          ref: ${{ env.GRS_SHA }}
+          path: .grs
+          persist-credentials: false
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install renderer deps
+        working-directory: .grs
+        run: |
+          npm ci --omit=dev --no-audit --no-fund
+          npm install --no-save --no-audit --no-fund express@^5.2.1
+
+      - name: Render cards
+        env:
+          PAT_1: ${{ secrets.GITHUB_TOKEN }}
+          PORT: ${{ env.GRS_PORT }}
+        run: bash scripts/render-cards.sh
+
+      - name: Commit refreshed cards
+        run: bash scripts/commit-cards.sh

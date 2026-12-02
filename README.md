@@ -32,31 +32,36 @@
   <tr>
     <td align="center">
       <a href="https://github.com/PavelDemyanenko/mcp-skillguard">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PavelDemyanenko&repo=mcp-skillguard&hide_border=true&theme=transparent" alt="MCP SkillGuard — Skills over MCP with human-in-the-loop guardrails"/>
+        <img src="./assets/mcp-skillguard-light.svg#gh-light-mode-only" alt="MCP SkillGuard — Skills over MCP with human-in-the-loop guardrails"/>
+        <img src="./assets/mcp-skillguard-dark.svg#gh-dark-mode-only" alt="MCP SkillGuard — Skills over MCP with human-in-the-loop guardrails"/>
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/PavelDemyanenko/backlog-mcp-prioritizer">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PavelDemyanenko&repo=backlog-mcp-prioritizer&hide_border=true&theme=transparent" alt="Backlog MCP Prioritizer — evidence-based YouTrack prioritization for AI agents"/>
+        <img src="./assets/backlog-mcp-prioritizer-light.svg#gh-light-mode-only" alt="Backlog MCP Prioritizer — evidence-based YouTrack prioritization for AI agents"/>
+        <img src="./assets/backlog-mcp-prioritizer-dark.svg#gh-dark-mode-only" alt="Backlog MCP Prioritizer — evidence-based YouTrack prioritization for AI agents"/>
       </a>
     </td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/PavelDemyanenko/figma-mcp-compact">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PavelDemyanenko&repo=figma-mcp-compact&hide_border=true&theme=transparent" alt="Figma MCP Compact — Figma designs for AI agents with ~94% fewer tokens"/>
+        <img src="./assets/figma-mcp-compact-light.svg#gh-light-mode-only" alt="Figma MCP Compact — Figma designs for AI agents with ~94% fewer tokens"/>
+        <img src="./assets/figma-mcp-compact-dark.svg#gh-dark-mode-only" alt="Figma MCP Compact — Figma designs for AI agents with ~94% fewer tokens"/>
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/PavelDemyanenko/gulp-parker">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PavelDemyanenko&repo=gulp-parker&hide_border=true&theme=transparent" alt="gulp-parker — stylesheet analysis in your Gulp pipeline"/>
+        <img src="./assets/gulp-parker-light.svg#gh-light-mode-only" alt="gulp-parker — stylesheet analysis in your Gulp pipeline"/>
+        <img src="./assets/gulp-parker-dark.svg#gh-dark-mode-only" alt="gulp-parker — stylesheet analysis in your Gulp pipeline"/>
       </a>
     </td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/PavelDemyanenko/chart-pilot">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PavelDemyanenko&repo=chart-pilot&hide_border=true&theme=transparent" alt="ChartPilot — prompt-driven charts over PostgreSQL in OpenSearch Dashboards"/>
+        <img src="./assets/chart-pilot-light.svg#gh-light-mode-only" alt="ChartPilot — prompt-driven charts over PostgreSQL in OpenSearch Dashboards"/>
+        <img src="./assets/chart-pilot-dark.svg#gh-dark-mode-only" alt="ChartPilot — prompt-driven charts over PostgreSQL in OpenSearch Dashboards"/>
       </a>
     </td>
   </tr>
@@ -79,7 +84,8 @@
 ### 📈 Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PavelDemyanenko&show_icons=true&hide_border=true&theme=transparent" alt="Pavel's GitHub stats"/>
+  <img src="./assets/stats-light.svg#gh-light-mode-only" alt="Pavel's GitHub stats"/>
+  <img src="./assets/stats-dark.svg#gh-dark-mode-only" alt="Pavel's GitHub stats"/>
 </p>
 
 <p align="center">
