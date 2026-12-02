@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #58A6FF;
+            fill: #388BFD;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -21,9 +21,9 @@
             .header { font-size: 15.5px; }
           }
           
-    .description { font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8B949E }
-    .gray { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8B949E }
-    .icon { fill: #D29922 }
+    .description { font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #6E7781 }
+    .gray { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #6E7781 }
+    .icon { fill: #6E7781 }
     .badge { font: 600 11px 'Segoe UI', Ubuntu, Sans-Serif; }
     .badge rect { opacity: 0.2 }
   
