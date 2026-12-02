@@ -246,24 +246,39 @@ def main():
 
     token = os.environ.get("GITHUB_TOKEN") or ""
     os.makedirs(args.out, exist_ok=True)
-    repos = [get(f"/repos/{args.user}/{name}", token) for name in args.repos.split()]
-    for repo in repos:
-        pin_card(repo, args.out)
+    failed = []
 
-    all_repos, page = [], 1
-    while True:
-        chunk = get(f"/users/{args.user}/repos?per_page=100&page={page}", token)
-        all_repos += chunk
-        if len(chunk) < 100:
-            break
-        page += 1
-    user = get(f"/users/{args.user}", token)
-    stats_card(user, all_repos, args.out, args.title or f"{args.user}'s GitHub Stats")
+    for name in args.repos.split():
+        try:
+            pin_card(get(f"/repos/{args.user}/{name}", token), args.out)
+        except urllib.error.HTTPError as error:
+            # One renamed or privatized repo must not freeze every other card:
+            # its previous SVG stays, and the non-zero exit makes it visible.
+            print(f"warning: {name}: HTTP {error.code}, keeping existing card", file=sys.stderr)
+            failed.append(name)
+
+    try:
+        all_repos, page = [], 1
+        while True:
+            chunk = get(f"/users/{args.user}/repos?per_page=100&page={page}", token)
+            all_repos += chunk
+            if len(chunk) < 100:
+                break
+            page += 1
+        user = get(f"/users/{args.user}", token)
+        stats_card(user, all_repos, args.out, args.title or f"{args.user}'s GitHub Stats")
+    except urllib.error.HTTPError as error:
+        print(f"warning: stats: HTTP {error.code}, keeping existing card", file=sys.stderr)
+        failed.append("stats")
+
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
     try:
-        main()
-    except urllib.error.HTTPError as error:
-        print(f"GitHub API error {error.code}: {error.reason}", file=sys.stderr)
+        sys.exit(main())
+    except urllib.error.URLError as error:
+        # Network/API failure: cards on main keep their last good content.
+        code = getattr(error, "code", "network")
+        print(f"GitHub API error {code}: {error.reason}", file=sys.stderr)
         sys.exit(1)

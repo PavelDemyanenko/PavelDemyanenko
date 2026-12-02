@@ -83,6 +83,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/PavelDemyanenko/PavelDemyanenko/actions/workflows/stats.yml">
+    <img alt="Profile cards refresh status" src="https://github.com/PavelDemyanenko/PavelDemyanenko/actions/workflows/stats.yml/badge.svg"/>
+  </a>
+</p>
+
+<p align="center">
   💬 Ask me about <strong>MCP servers, Spring AI, RAG and OpenSearch</strong> — or reach out on
   <a href="https://x.com/paveldemyanenko">X</a>. Always open to collaborating on agentic tooling.
 </p>
