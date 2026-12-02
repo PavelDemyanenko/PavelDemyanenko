@@ -52,6 +52,10 @@ done
 if grep -lq "Something went wrong" assets/*.svg; then
   echo "error cards rendered:"
   grep -l "Something went wrong" assets/*.svg
+  echo "--- error message from first failing card:"
+  grep -o '<tspan[^>]*>[^<]*</tspan>' "$(grep -l "Something went wrong" assets/*.svg | head -1)" | sed 's/<[^>]*>//g'
+  echo "--- renderer log:"
+  tail -20 grs.log
   exit 1
 fi
 
