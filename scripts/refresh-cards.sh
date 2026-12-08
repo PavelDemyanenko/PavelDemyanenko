@@ -14,7 +14,7 @@ set -euo pipefail
 # Pinned so the card layout cannot drift under us; bump deliberately.
 GRS_SHA="${GRS_SHA:-54a7985aeefda00d5eadb55b80c17c7f976c37d2}"
 GH_USER="${GH_USER:-PavelDemyanenko}"
-REPOS="${REPOS:-mcp-skillguard backlog-mcp-prioritizer figma-mcp-compact gulp-parker chart-pilot}"
+REPOS="${REPOS:-dlp-guardrail mcp-skillguard backlog-mcp-prioritizer figma-mcp-compact gulp-parker chart-pilot}"
 PORT="${PORT:-9137}"
 # disable_animations: upstream cards fade in via CSS, i.e. their stat rows start
 # at opacity:0. That only resolves in renderers that run animations, and these
