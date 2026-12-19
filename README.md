@@ -26,47 +26,6 @@
 
 ---
 
-### 📌 Pinned projects
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/PavelDemyanenko/dlp-guardrail">
-        <img src="./assets/dlp-guardrail.svg" alt="DLP Guardrail for Kubernetes — synchronous L7 DLP: Envoy ext_proc + Presidio, BLOCK/MASK PII in JSON traffic"/>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/PavelDemyanenko/mcp-skillguard">
-        <img src="./assets/mcp-skillguard.svg" alt="MCP SkillGuard — Skills over MCP with human-in-the-loop guardrails"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/PavelDemyanenko/backlog-mcp-prioritizer">
-        <img src="./assets/backlog-mcp-prioritizer.svg" alt="Backlog MCP Prioritizer — evidence-based YouTrack prioritization for AI agents"/>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/PavelDemyanenko/figma-mcp-compact">
-        <img src="./assets/figma-mcp-compact.svg" alt="Figma MCP Compact — Figma designs for AI agents with ~94% fewer tokens"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/PavelDemyanenko/gulp-parker">
-        <img src="./assets/gulp-parker.svg" alt="gulp-parker — stylesheet analysis in your Gulp pipeline"/>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/PavelDemyanenko/chart-pilot">
-        <img src="./assets/chart-pilot.svg" alt="ChartPilot — prompt-driven charts over PostgreSQL in OpenSearch Dashboards"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
 ### 🧰 Toolbox
 
 <p>
@@ -79,12 +38,6 @@
   <img alt="OpenSearch" src="https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-</p>
-
-### 📈 Stats
-
-<p align="center">
-  <img src="./assets/stats.svg" alt="Pavel's GitHub stats"/>
 </p>
 
 <p align="center">
